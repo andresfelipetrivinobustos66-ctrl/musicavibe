@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MúsicaVibe</title>
+    <link rel="stylesheet" href="Css/style.css">
+</head>
+<body>
+
+    <!-- NAV -->
+    <header>
+        <div class="logo">
+            <div class="logo-icon"></div>
+            <h1>MúsicaVibe</h1>
+        </div>
+
+        <nav class="menu">
+    <a href="#inicio">Inicio</a><a href="#artistas">Artistas</a><a href="#albumes">Álbumes</a><a href="#playlists">Playlists</a><a href="#contacto">Contacto</a>
+        </nav>
+        <div class="menu-btn">☰</div>
+    </header>
+
+    <!-- INICIO -->
+    <section id="inicio" class="hero">
+        <h1>Música sin límites</h1>
+        <p>Playlists, artistas y álbumes como en Spotify.</p>
+        <button class="btn-green">Explorar</button>
+    </section>
+
+    <!-- ARTISTAS -->
+    <section id="artistas">
+        <h1>⭐Artistas Destacados</h1>
+
+        <div class="cards">
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Blessd.jpg">
+                <h3>Artista 1</h3>
+            </div>
+
+            <div class="card">
+                <img src="https://lastfm.freetls.fastly.net/i/u/ar0/13be0b6c4bcdff94494db9deb392a077.jpg">
+                <h3>Artista 2</h3>
+            </div>
+
+            <div class="card">
+                <img src="https://f.radio-grpp.io/2025/02/19/585358_1707879.jpg?imgdimension=look">
+                <h3>Artista 3</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- ÁLBUMES (CON PORTADAS) -->
+    <section id="albumes">
+        <h1>⭐Álbumes Destacados</h1>
+
+        <div class="cards">
+            <div class="card">
+                <img src="https://cdn-images.dzcdn.net/images/cover/e6089527c9a7e7b44ae87d6d7dd7f2dc/0x1900-000000-80-0-0.jpg">
+                <h3>Álbum Éxitos</h3>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn-images.dzcdn.net/images/cover/17fbee5617519ef70512e6b23fd8f786/1900x1900-000000-80-0-0.jpg">
+                <h3>Urban Style</h3>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn-images.dzcdn.net/images/cover/c240e043a6b5fb1bf21f75356a663d44/0x1900-000000-80-0-0.jpg">
+                <h3>Trap Zone</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- PLAYLISTS -->
+    <section id="playlists">
+        <h1>🎧Playlists</h1>
+
+        <div class="cards">
+            <div class="playlist">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3Ezc0qxP9j7T0zyn4BqyO7emoZuzHs1_sLw&s">
+                <h3>Top Mundial</h3>
+            </div>
+
+            <div class="playlist">
+                <img src="https://i.ytimg.com/vi/cN-JLPGoHQ0/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLD1qJnLxVWP7_x0ydauRULNDPN3Hg">
+                <h3>Fiesta Latina</h3>
+            </div>
+
+            <div class="playlist">
+                <img src="https://pbs.twimg.com/media/G67m9cfXkAI7sBE.jpg">
+                <h3>Trap Hits</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+
+        <form>
+            <label>Nombre</label>
+            <input type="text">
+
+            <label>Correo</label>
+            <input type="email">
+
+            <label>Mensaje</label>
+            <textarea></textarea>
+
+            <button class="btn-green">Enviar</button>
+        </form>
+    </section>
+
+    <!-- REPRODUCTOR PERSONALIZADO -->
+    <div class="player">
+        <img src="https://i.scdn.co/image/ab67616d00001e020a0ee97e8ba4373476538f19" class="player-cover">
+
+        <div class="player-info">
+            <strong>Medallo</strong>
+            <span> Blessd - Justin Quiles</span>
+        </div>
+
+        <div class="player-controls">
+            <button>⏮</button>
+            <button>▶️</button>
+            <button>⏭</button>
+        </div>
+    </div>
+
+    <footer>
+        © 2025 MúsicaVibe
+    </footer>
+    <script>
+         const menuBtn = document.querySelector('.menu-btn');
+         const nav = document.querySelector('.nav');
+
+        menuBtn.onclick = () => {
+        nav.classList.toggle('open');
+        };
+    </script>
+</body>
+</html>
